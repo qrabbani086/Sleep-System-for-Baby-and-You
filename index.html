@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Nutritionist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "@google/genai": "https://esm.sh/@google/genai@^0.14.0"
+        }
+      }
+    </script>
+    <!-- 
+      TODO: Replace ca-pub-XXXXXXXXXXXXXXXX with your own AdSense Publisher ID.
+    -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+     crossorigin="anonymous"></script>
+    <script type="module" src="index.tsx"></script>
+</head>
+<body>
+    <div id="app-container">
+        <header>
+            <h1>🍏 AI Nutritionist</h1>
+            <p>Enter a food item or a full recipe to get its nutritional facts and tailored health insights.</p>
+        </header>
+        <main>
+            <form id="nutrition-form">
+                <textarea id="food-input" name="food" placeholder="e.g., '1 cup of blueberries' or paste a full recipe here..." required autocomplete="off" rows="5"></textarea>
+                
+                <fieldset class="options-group">
+                    <legend>Get tailored insights for:</legend>
+                    <div class="option-item">
+                        <input type="checkbox" id="diabetes-check" name="insights" value="diabetes">
+                        <label for="diabetes-check">🩸 Diabetes Friendliness</label>
+                    </div>
+                    <div class="option-item">
+                        <input type="checkbox" id="gut-check" name="insights" value="gut">
+                        <label for="gut-check">🌿 Gut Friendliness</label>
+                    </div>
+                    <div class="option-item">
+                        <input type="checkbox" id="health-check" name="insights" value="health">
+                        <label for="health-check">❤️ General Health</label>
+                    </div>
+                </fieldset>
+
+                <button type="submit" id="submit-button">Get Nutrition Facts</button>
+            </form>
+
+            <!-- 
+              AdSense Ad Unit
+              TODO: Replace ca-pub-XXXXXXXXXXXXXXXX with your own AdSense Publisher ID
+                    and YYYYYYYYYY with your Ad Slot ID.
+            -->
+            <div class="ad-container">
+                <ins class="adsbygoogle"
+                    style="display:block"
+                    data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+                    data-ad-slot="YYYYYYYYYY"
+                    data-ad-format="auto"
+                    data-full-width-responsive="true"></ins>
+                <script>
+                    (adsbygoogle = window.adsbygoogle || []).push({});
+                </script>
+            </div>
+            
+            <div id="results-container" aria-live="polite"></div>
+        </main>
+        <footer>
+            <p>Powered by the Gemini API</p>
+        </footer>
+    </div>
+</body>
+</html>

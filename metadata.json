@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Nutritionist",
+  "description": "You can now paste an entire recipe—ingredients and instructions—into the text area. The app will intelligently determine that it's a recipe and provide a consolidated nutritional breakdown for the whole dish. This makes it incredibly useful for understanding the health profile of your home-cooked meals.",
+  "requestFramePermissions": []
+}
